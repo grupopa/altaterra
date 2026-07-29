@@ -10,6 +10,16 @@ export function Hero() {
       className="relative min-h-[100dvh] flex items-center bg-[var(--color-deep-navy)] overflow-hidden"
     >
 
+      {/* Hero background image */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src="/images/hero/hero-bg.webp"
+          alt="AltaTerra Engenharia - Ambiente corporativo moderno"
+          className="w-full h-full object-cover opacity-20"
+        />
+        <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-deep-navy)] via-[var(--color-deep-navy)]/90 to-[var(--color-navy-800)]" />
+      </div>
+
       {/* Grid pattern overlay */}
       <div
         className="absolute inset-0 opacity-[0.03]"

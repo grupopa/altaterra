@@ -26,7 +26,7 @@ export function WhatsAppFab() {
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.5 }}
           transition={{ type: "spring", stiffness: 400, damping: 20 }}
-          className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-[var(--shadow-floating)] hover:scale-110 transition-transform duration-[var(--duration-fast)]"
+          className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[var(--color-technical-cyan)] text-white flex items-center justify-center shadow-[0_0_20px_rgba(0,200,83,0.5)] hover:scale-110 hover:shadow-[0_0_30px_rgba(0,200,83,0.7)] transition-all duration-[var(--duration-fast)]"
         >
           {/* WhatsApp SVG icon */}
           <svg viewBox="0 0 24 24" fill="currentColor" className="w-7 h-7">
