@@ -53,22 +53,22 @@ const PROJECTS = [
 const CATEGORY_COLORS: Record<string, { bg: string; text: string; border: string }> = {
   Software: {
     bg: "bg-[var(--color-cyan-50)]",
-    text: "text-[var(--color-cyan-700)]",
+    text: "text-[var(--color-technical-cyan)]",
     border: "border-l-[var(--color-technical-cyan)]",
   },
   Engenharia: {
     bg: "bg-[var(--color-green-50)]",
-    text: "text-[var(--color-green-700)]",
+    text: "text-[var(--color-green-500)]",
     border: "border-l-[var(--color-engineering-green)]",
   },
   Tecnologia: {
-    bg: "bg-[var(--color-navy-50)]",
-    text: "text-[var(--color-navy-600)]",
-    border: "border-l-[var(--color-deep-navy)]",
+    bg: "bg-[var(--color-cyan-50)]",
+    text: "text-[var(--color-technical-cyan)]",
+    border: "border-l-[var(--color-technical-cyan)]",
   },
   Ambiental: {
     bg: "bg-[var(--color-green-50)]",
-    text: "text-[var(--color-green-700)]",
+    text: "text-[var(--color-green-500)]",
     border: "border-l-[var(--color-engineering-green)]",
   },
 };
@@ -108,7 +108,7 @@ export function Projects() {
                   </span>
                 </div>
                 <div className="p-5 flex flex-col flex-1">
-                  <h4 className="text-[length:var(--text-subtitle)] font-bold text-[var(--color-text-primary)] mb-2">
+                  <h4 className="text-[length:var(--text-subtitle)] font-bold text-white mb-2">
                     {p.title}
                   </h4>
                   <p className="text-sm text-[var(--color-text-secondary)] leading-relaxed mb-4 flex-1">

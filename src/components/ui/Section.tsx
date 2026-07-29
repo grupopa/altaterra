@@ -14,7 +14,7 @@ interface SectionProps {
 const variantStyles: Record<Variant, string> = {
   default: "bg-[var(--color-surface)]",
   secondary: "bg-[var(--color-surface-secondary)]",
-  dark: "bg-[var(--color-text-primary)] text-[var(--color-text-inverse)]",
+  dark: "bg-[var(--color-deep-navy)] text-[var(--color-text-inverse)]",
   navy: "bg-[var(--color-deep-navy)] text-[var(--color-text-inverse)]",
 };
 

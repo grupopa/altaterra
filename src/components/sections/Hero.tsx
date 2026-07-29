@@ -141,7 +141,7 @@ export function Hero() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
           >
-            <div className="w-full max-w-md p-8 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10">
+            <div className="w-full max-w-md p-8 rounded-2xl bg-[#1A1A1A]/60 backdrop-blur-[10px] border border-[var(--color-border)]">
               <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[var(--color-engineering-green)] to-[var(--color-technical-cyan)] flex items-center justify-center mb-6">
                 <svg
                   width="28"

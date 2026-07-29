@@ -60,7 +60,7 @@ export function Contact() {
                   </svg>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-[var(--color-text-primary)]">Email</h4>
+                  <h4 className="font-semibold text-white">Email</h4>
                   <a href="mailto:contato@altaterra.eng.br" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
                     contato@altaterra.eng.br
                   </a>
@@ -73,7 +73,7 @@ export function Contact() {
                   </svg>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-[var(--color-text-primary)]">Telefone</h4>
+                  <h4 className="font-semibold text-white">Telefone</h4>
                   <a href="tel:+553130915390" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
                     +55 (31) 3091-5390
                   </a>
@@ -86,7 +86,7 @@ export function Contact() {
                   </svg>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-[var(--color-text-primary)]">WhatsApp</h4>
+                  <h4 className="font-semibold text-white">WhatsApp</h4>
                   <a href="https://wa.me/553130915390" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
                     (31) 3091-5390
                   </a>
@@ -100,7 +100,7 @@ export function Contact() {
                   </svg>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-[var(--color-text-primary)]">Endereço</h4>
+                  <h4 className="font-semibold text-white">Endereço</h4>
                   <address className="text-[var(--color-text-secondary)] not-italic">
                     Rua Albertino Maia, 460, Loja 1<br />
                     João Pinheiro, MG — 38.770-000
@@ -113,7 +113,7 @@ export function Contact() {
 
         {/* Right — Form */}
         <ScrollReveal delay={0.2}>
-          <form onSubmit={handleSubmit} className="bg-white rounded-2xl p-6 md:p-8 shadow-[var(--shadow-card)] border border-[var(--color-border)]">
+          <form onSubmit={handleSubmit} className="bg-[#1A1A1A]/60 backdrop-blur-[10px] rounded-2xl p-6 md:p-8 shadow-[var(--shadow-card)] border border-[var(--color-border)]">
             {status === "success" && (
               <motion.div
                 initial={{ opacity: 0, y: -10 }}
@@ -149,7 +149,7 @@ export function Contact() {
 
             <div className="grid md:grid-cols-2 gap-4">
               <div className="md:col-span-2">
-                <label htmlFor="nome" className="block text-sm font-semibold text-[var(--color-text-primary)] mb-1.5">
+                <label htmlFor="nome" className="block text-sm font-semibold text-white mb-1.5">
                   Nome completo *
                 </label>
                 <input
@@ -159,13 +159,13 @@ export function Contact() {
                   required
                   value={formData.nome}
                   onChange={(e) => setFormData({ ...formData, nome: e.target.value })}
-                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-secondary)] text-[var(--color-text-primary)] placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
+                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-white placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
                   placeholder="Seu nome completo"
                   disabled={status === "loading"}
                 />
               </div>
               <div>
-                <label htmlFor="email" className="block text-sm font-semibold text-[var(--color-text-primary)] mb-1.5">
+                <label htmlFor="email" className="block text-sm font-semibold text-white mb-1.5">
                   Email *
                 </label>
                 <input
@@ -175,13 +175,13 @@ export function Contact() {
                   required
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-secondary)] text-[var(--color-text-primary)] placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
+                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-white placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
                   placeholder="seu@email.com"
                   disabled={status === "loading"}
                 />
               </div>
               <div>
-                <label htmlFor="telefone" className="block text-sm font-semibold text-[var(--color-text-primary)] mb-1.5">
+                <label htmlFor="telefone" className="block text-sm font-semibold text-white mb-1.5">
                   Telefone
                 </label>
                 <input
@@ -190,13 +190,13 @@ export function Contact() {
                   name="telefone"
                   value={formData.telefone}
                   onChange={(e) => setFormData({ ...formData, telefone: e.target.value })}
-                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-secondary)] text-[var(--color-text-primary)] placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
+                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-white placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
                   placeholder="(31) 99999-9999"
                   disabled={status === "loading"}
                 />
               </div>
               <div className="md:col-span-2">
-                <label htmlFor="empresa" className="block text-sm font-semibold text-[var(--color-text-primary)] mb-1.5">
+                <label htmlFor="empresa" className="block text-sm font-semibold text-white mb-1.5">
                   Órgão / Empresa *
                 </label>
                 <input
@@ -206,13 +206,13 @@ export function Contact() {
                   required
                   value={formData.empresa}
                   onChange={(e) => setFormData({ ...formData, empresa: e.target.value })}
-                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-secondary)] text-[var(--color-text-primary)] placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
+                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-white placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)]"
                   placeholder="Nome do órgão ou empresa"
                   disabled={status === "loading"}
                 />
               </div>
               <div className="md:col-span-2">
-                <label htmlFor="mensagem" className="block text-sm font-semibold text-[var(--color-text-primary)] mb-1.5">
+                <label htmlFor="mensagem" className="block text-sm font-semibold text-white mb-1.5">
                   Mensagem *
                 </label>
                 <textarea
@@ -222,7 +222,7 @@ export function Contact() {
                   rows={5}
                   value={formData.mensagem}
                   onChange={(e) => setFormData({ ...formData, mensagem: e.target.value })}
-                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-secondary)] text-[var(--color-text-primary)] placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)] resize-none"
+                  className="w-full px-4 py-3 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-white placeholder-[var(--color-text-tertiary)] focus:outline-none focus:border-[var(--color-technical-cyan)] focus:ring-2 focus:ring-[var(--color-cyan-200)] transition-all duration-[var(--duration-fast)] resize-none"
                   placeholder="Descreva brevemente seu projeto ou necessidade..."
                   disabled={status === "loading"}
                 />

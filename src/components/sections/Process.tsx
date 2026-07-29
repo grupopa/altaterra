@@ -50,7 +50,7 @@ export function Process() {
               {i < STEPS.length - 1 && (
                 <div className="hidden md:block absolute top-8 left-[calc(50%+2rem)] right-[calc(-50%+2rem)] h-[2px] bg-gradient-to-r from-[var(--color-engineering-green)] to-[var(--color-technical-cyan)] opacity-30" />
               )}
-              <h4 className="text-[length:var(--text-subtitle)] font-bold text-[var(--color-text-primary)] mb-2">
+              <h4 className="text-[length:var(--text-subtitle)] font-bold text-white mb-2">
                 {s.title}
               </h4>
               <p className="text-sm text-[var(--color-text-secondary)] leading-relaxed">

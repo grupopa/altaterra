@@ -42,7 +42,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-[var(--color-deep-navy)] text-white/80">
+    <footer className="bg-[var(--color-surface-secondary)] text-white/80 border-t border-[var(--color-border-subtle)]">
       <Section variant="navy" compact>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 py-8">
           {FOOTER_SECTIONS.map((group) => (
@@ -66,7 +66,7 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="border-t border-white/10 pt-8 pb-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/40">
+        <div className="border-t border-[var(--color-border)] pt-8 pb-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/40">
           <span>© {year} AltaTerra Engenharia & Tecnologia. Todos os direitos reservados.</span>
           <div className="flex gap-4">
             <a href="#" className="hover:text-white/60 transition-colors" aria-label="LinkedIn">

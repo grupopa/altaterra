@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 /* ═══════════════════════════════════════════════
-   AltaTerra Design System — "The Precision Lab"
-   Design tokens extracted from DESIGN.md
+   AltaTerra Design System — "Emerald Dark"
+   Design tokens updated to emerald green palette
    ═══════════════════════════════════════════════ */
 
 @theme inline {
@@ -10,82 +10,83 @@
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
 
   /* ─── Color Anchors ─── */
-  --color-deep-navy: #0A2540;
-  --color-technical-cyan: #00B4D8;
-  --color-engineering-green: #2D6A4F;
+  --color-deep-navy: #0A0A0A;
+  --color-technical-cyan: #00C853;
+  --color-engineering-green: #00C853;
 
   /* ─── Semantic Colors ─── */
-  --color-surface: #FFFFFF;
-  --color-surface-secondary: #F8FAFC;
-  --color-surface-tertiary: #F1F5F9;
-  --color-surface-elevated: #FFFFFF;
+  --color-surface: #0A0A0A;
+  --color-surface-secondary: #1A1A1A;
+  --color-surface-tertiary: #141414;
+  --color-surface-elevated: #1A1A1A;
 
-  --color-text-primary: #0F172A;
-  --color-text-secondary: #475569;
-  --color-text-tertiary: #94A3B8;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A0A0A0;
+  --color-text-tertiary: #666666;
   --color-text-inverse: #FFFFFF;
-  --color-text-on-dark: #E2E8F0;
+  --color-text-on-dark: #A0A0A0;
 
-  --color-border: #E2E8F0;
-  --color-border-subtle: #F1F5F9;
+  --color-border: #333333;
+  --color-border-subtle: #222222;
 
   --color-accent: var(--color-technical-cyan);
-  --color-accent-subtle: #E0F7FF;
+  --color-accent-subtle: #0A1F12;
 
-  /* ─── Tonal Ramps (8-step) ─── */
-  --color-navy-50: #E6EBF1;
-  --color-navy-100: #C0CDDA;
-  --color-navy-200: #99AFC3;
-  --color-navy-300: #7291AC;
-  --color-navy-400: #55799B;
-  --color-navy-500: #386189;
-  --color-navy-600: #2A4A6D;
-  --color-navy-700: #1E3651;
+  /* ─── Tonal Ramps (8-step) — Emerald ─── */
+  --color-navy-50: #0E1A0E;
+  --color-navy-100: #132213;
+  --color-navy-200: #1A331A;
+  --color-navy-300: #264426;
+  --color-navy-400: #335A33;
+  --color-navy-500: #3E6E3E;
+  --color-navy-600: #1A3A1A;
+  --color-navy-700: #143014;
   --color-navy-800: var(--color-deep-navy);
-  --color-navy-900: #071A2E;
+  --color-navy-900: #060606;
 
-  --color-cyan-50: #E0F7FF;
-  --color-cyan-100: #B3ECFF;
-  --color-cyan-200: #80E0FF;
-  --color-cyan-300: #4DD4FF;
-  --color-cyan-400: #26CAFF;
+  --color-cyan-50: #0A1F12;
+  --color-cyan-100: #103820;
+  --color-cyan-200: #1A5C33;
+  --color-cyan-300: #22803F;
+  --color-cyan-300: #00C853;
+  --color-cyan-400: #2EAA54;
   --color-cyan-500: var(--color-technical-cyan);
-  --color-cyan-600: #0096B8;
-  --color-cyan-700: #007891;
-  --color-cyan-800: #005C6D;
-  --color-cyan-900: #003E49;
+  --color-cyan-600: #00A344;
+  --color-cyan-700: #007D34;
+  --color-cyan-800: #005D27;
+  --color-cyan-900: #003D19;
 
-  --color-green-50: #EDF5F1;
-  --color-green-100: #D1E8DB;
-  --color-green-200: #B0D8C2;
-  --color-green-300: #8EC8A8;
-  --color-green-400: #74BB95;
-  --color-green-500: #5AAB81;
-  --color-green-600: #4A8F6A;
+  --color-green-50: #0A1F12;
+  --color-green-100: #103820;
+  --color-green-200: #1A5C33;
+  --color-green-300: #22803F;
+  --color-green-400: #2EAA54;
+  --color-green-500: #00C853;
+  --color-green-600: #00A344;
   --color-green-700: var(--color-engineering-green);
-  --color-green-800: #1D4E3A;
-  --color-green-900: #143528;
+  --color-green-800: #005D27;
+  --color-green-900: #003D19;
 
   /* ─── Neutral Scale ─── */
   --color-neutral-0: #FFFFFF;
-  --color-neutral-50: #F8FAFC;
-  --color-neutral-100: #F1F5F9;
-  --color-neutral-200: #E2E8F0;
-  --color-neutral-300: #CBD5E1;
-  --color-neutral-400: #94A3B8;
-  --color-neutral-500: #64748B;
-  --color-neutral-600: #475569;
-  --color-neutral-700: #334155;
-  --color-neutral-800: #1E293B;
-  --color-neutral-900: #0F172A;
+  --color-neutral-50: #1A1A1A;
+  --color-neutral-100: #222222;
+  --color-neutral-200: #333333;
+  --color-neutral-300: #444444;
+  --color-neutral-400: #666666;
+  --color-neutral-500: #888888;
+  --color-neutral-600: #A0A0A0;
+  --color-neutral-700: #CCCCCC;
+  --color-neutral-800: #E0E0E0;
+  --color-neutral-900: #FFFFFF;
 
   /* ─── Status Colors ─── */
   --color-error: #DC2626;
-  --color-error-light: #FEE2E2;
-  --color-success: #16A34A;
-  --color-success-light: #DCFCE7;
+  --color-error-light: #1A0808;
+  --color-success: #00C853;
+  --color-success-light: #0A1F12;
   --color-warning: #D97706;
-  --color-warning-light: #FEF3C7;
+  --color-warning-light: #1A1408;
 
   /* ─── Spacing Scale ─── */
   --spacing-section: 6rem;
@@ -104,13 +105,13 @@
 
   /* ─── Elevation (Flat-By-Default, Híbrido) ─── */
   --shadow-surface: none;
-  --shadow-subtle: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
-  --shadow-card-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
-  --shadow-elevated: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
-  --shadow-floating: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
-  --shadow-focus: 0 0 0 2px #00B4D8;
-  --shadow-focus-dark: 0 0 0 2px rgba(0, 180, 216, 0.5);
+  --shadow-subtle: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.4);
+  --shadow-floating: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  --shadow-focus: 0 0 0 2px #00C853;
+  --shadow-focus-dark: 0 0 0 2px rgba(0, 200, 83, 0.5);
 
   /* ─── Shape Language ─── */
   --radius-sm: 6px;
@@ -163,7 +164,7 @@
 :root {
   --background: var(--color-surface);
   --foreground: var(--color-text-primary);
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 html {
@@ -199,22 +200,22 @@ body {
 /* ─── Selection ─── */
 ::selection {
   background: var(--color-cyan-200);
-  color: var(--color-deep-navy);
+  color: #FFFFFF;
 }
 
-/* ─── Scrollbar (subtle) ─── */
+/* ─── Scrollbar (dark) ─── */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--color-neutral-100);
+  background: #111111;
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--color-neutral-300);
+  background: #333333;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-neutral-400);
+  background: #444444;
 }
 
 /* ─── Utility: Section Container ─── */

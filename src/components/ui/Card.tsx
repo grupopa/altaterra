@@ -30,7 +30,7 @@ export function Card({
         paddingMap[padding],
         dark
           ? "border-white/10 bg-white/5 hover:bg-white/8"
-          : "border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-cyan-200)]",
+          : "border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-technical-cyan)]/50",
         hover && !dark && "hover:shadow-[var(--shadow-card-hover)] hover:-translate-y-0.5",
         hover && dark && "hover:bg-white/10",
         className,
@@ -77,7 +77,7 @@ export function StatCard({ value, label, dark = false }: StatCardProps) {
           "text-[length:var(--text-headline)] font-extrabold leading-none mb-1",
           dark
             ? "text-[var(--color-technical-cyan)]"
-            : "text-[var(--color-deep-navy)]",
+            : "text-[var(--color-text-primary)]",
         ].join(" ")}
       >
         {value}

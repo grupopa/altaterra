@@ -62,13 +62,13 @@ export function About() {
               {FEATURES.map((f) => (
                 <div
                   key={f.title}
-                  className="flex gap-3 p-3 rounded-lg hover:bg-[var(--color-neutral-50)] transition-colors duration-[var(--duration-fast)]"
+                  className="flex gap-3 p-3 rounded-lg hover:bg-[var(--color-surface-tertiary)] transition-colors duration-[var(--duration-fast)]"
                 >
-                  <span className="w-10 h-10 rounded-lg bg-gradient-to-br from-[var(--color-green-50)] to-[var(--color-cyan-50)] flex items-center justify-center shrink-0 text-[var(--color-technical-cyan)]">
+                  <span className="w-10 h-10 rounded-lg bg-[var(--color-cyan-50)] flex items-center justify-center shrink-0 text-[var(--color-technical-cyan)]">
                     {f.icon}
                   </span>
                   <div>
-                    <h4 className="text-sm font-semibold text-[var(--color-text-primary)]">
+                    <h4 className="text-sm font-semibold text-white">
                       {f.title}
                     </h4>
                     <p className="text-xs text-[var(--color-text-secondary)] mt-0.5 leading-relaxed">
@@ -87,8 +87,8 @@ export function About() {
             {/* Main card with image */}
             <div className="relative rounded-2xl overflow-hidden">
               <Image
-                src="/images/about/office.webp"
-                alt="Escritório corporativo com monitores exibindo projetos técnicos de engenharia"
+                src="/images/about/team.webp"
+                alt="Equipe de engenheiros em escritório técnico com monitores exibindo dados geológicos"
                 width={800}
                 height={500}
                 className="w-full h-[420px] object-cover"
@@ -110,12 +110,12 @@ export function About() {
               </div>
             </div>
             {/* Floating card */}
-            <div className="absolute -bottom-4 left-6 right-6 bg-white rounded-xl p-4 shadow-[var(--shadow-elevated)] flex items-center gap-3">
+            <div className="absolute -bottom-4 left-6 right-6 bg-[var(--color-surface-elevated)]/80 backdrop-blur-md border border-[var(--color-border)] rounded-xl p-4 shadow-[var(--shadow-elevated)] flex items-center gap-3">
               <span className="w-10 h-10 rounded-lg bg-gradient-to-br from-[var(--color-technical-cyan)] to-[var(--color-cyan-600)] flex items-center justify-center text-white text-lg shrink-0">
                 📍
               </span>
               <div>
-                <div className="font-extrabold text-[var(--color-text-primary)]">
+                <div className="font-extrabold text-white">
                   João Pinheiro
                 </div>
                 <div className="text-xs text-[var(--color-text-secondary)] font-mono">

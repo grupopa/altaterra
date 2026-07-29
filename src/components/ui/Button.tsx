@@ -19,19 +19,19 @@ interface ButtonProps
 
 const variants: Record<Variant, string> = {
   primary: [
-    "bg-[var(--color-deep-navy)] text-white",
-    "hover:bg-[var(--color-navy-700)]",
-    "active:bg-[var(--color-navy-900)]",
-    "shadow-none hover:shadow-[var(--shadow-subtle)]",
-    "transition-colors duration-[var(--duration-normal)]",
+    "bg-[var(--color-technical-cyan)] text-white",
+    "hover:bg-[var(--color-cyan-600)]",
+    "active:bg-[var(--color-cyan-700)]",
+    "shadow-[0_0_0_1px_rgba(0,200,83,0.3)] hover:shadow-[0_0_20px_rgba(0,200,83,0.4)]",
+    "transition-all duration-[var(--duration-normal)]",
     "rounded-[var(--radius-md)]",
     "font-semibold",
   ].join(" "),
   outline: [
-    "border-2 border-[var(--color-deep-navy)] text-[var(--color-deep-navy)]",
+    "border-2 border-[var(--color-technical-cyan)] text-[var(--color-technical-cyan)]",
     "bg-transparent",
-    "hover:bg-[var(--color-deep-navy)] hover:text-white",
-    "active:bg-[var(--color-navy-700)] active:text-white",
+    "hover:bg-[var(--color-technical-cyan)] hover:text-white",
+    "active:bg-[var(--color-cyan-700)] active:text-white",
     "rounded-[var(--radius-md)]",
     "font-semibold",
   ].join(" "),
@@ -42,7 +42,7 @@ const variants: Record<Variant, string> = {
   ].join(" "),
   nav: [
     "text-[var(--color-text-secondary)]",
-    "hover:text-[var(--color-deep-navy)]",
+    "hover:text-[var(--color-technical-cyan)]",
     "transition-colors duration-[var(--duration-fast)]",
     "rounded-[var(--radius-sm)]",
     "px-3 py-2",

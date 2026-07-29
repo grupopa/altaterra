@@ -108,7 +108,7 @@ function ServiceCard({
           </span>
         </CardIcon>
         <div className="flex-1 min-w-0">
-          <h4 className="text-[length:var(--text-subtitle)] font-bold text-[var(--color-text-primary)] mb-1 group-hover:text-[var(--color-technical-cyan)] transition-colors duration-[var(--duration-fast)]">
+          <h4 className="text-[length:var(--text-subtitle)] font-bold text-white mb-1 group-hover:text-[var(--color-technical-cyan)] transition-colors duration-[var(--duration-fast)]">
             {title}
           </h4>
           <p className="text-sm text-[var(--color-text-secondary)] leading-relaxed">
