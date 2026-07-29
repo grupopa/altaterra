@@ -15,9 +15,10 @@ export function Hero() {
         <img
           src="/images/hero/hero-bg.webp"
           alt="AltaTerra Engenharia - Ambiente corporativo moderno"
-          className="w-full h-full object-cover opacity-20"
+          className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-deep-navy)] via-[var(--color-deep-navy)]/90 to-[var(--color-navy-800)]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-surface)] via-[var(--color-surface)]/70 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-transparent to-[var(--color-surface)]/40" />
       </div>
 
       {/* Grid pattern overlay */}
