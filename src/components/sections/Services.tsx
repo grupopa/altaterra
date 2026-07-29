@@ -133,8 +133,41 @@ export function Services() {
       </ScrollReveal>
 
       <div className="grid lg:grid-cols-2 gap-12">
-        {/* Technology pillar */}
+        {/* Engineering pillar */}
         <ScrollReveal delay={0.1}>
+          <div className="mb-6 pb-4 border-b-2 border-[var(--color-engineering-green)]">
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 rounded-lg bg-[var(--color-green-50)] flex items-center justify-center">
+                <svg
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="var(--color-technical-cyan)"
+                  strokeWidth="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                </svg>
+              </span>
+              <div>
+                <h3 className="text-lg font-extrabold text-[var(--color-engineering-green)]">
+                  Engenharia
+                </h3>
+                <p className="text-sm text-[var(--color-text-secondary)]">
+                  Minas, ambiental e projetos técnicos
+                </p>
+              </div>
+            </div>
+          </div>
+          <StaggerContainer className="flex flex-col gap-4" staggerDelay={0.08}>
+            {ENG_SERVICES.map((s) => (
+              <ServiceCard key={s.title} {...s} accent="green" />
+            ))}
+          </StaggerContainer>
+        </ScrollReveal>
+
+        {/* Technology pillar */}
+        <ScrollReveal delay={0.2}>
           <div className="mb-6 pb-4 border-b-2 border-[var(--color-technical-cyan)]">
             <div className="flex items-center gap-3">
               <span className="w-10 h-10 rounded-lg bg-[var(--color-cyan-50)] flex items-center justify-center">
@@ -147,39 +180,6 @@ export function Services() {
                   viewBox="0 0 24 24"
                 >
                   <path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
-              </span>
-              <div>
-                <h3 className="text-lg font-extrabold text-[var(--color-technical-cyan)]">
-                  Tecnologia
-                </h3>
-                <p className="text-sm text-[var(--color-text-secondary)]">
-                  Software, hardware e suporte de TI
-                </p>
-              </div>
-            </div>
-          </div>
-          <StaggerContainer className="flex flex-col gap-4" staggerDelay={0.08}>
-            {TECH_SERVICES.map((s) => (
-              <ServiceCard key={s.title} {...s} accent="cyan" />
-            ))}
-          </StaggerContainer>
-        </ScrollReveal>
-
-        {/* Engineering pillar */}
-        <ScrollReveal delay={0.2}>
-          <div className="mb-6 pb-4 border-b-2 border-[var(--color-engineering-green)]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 rounded-lg bg-[var(--color-green-50)] flex items-center justify-center">
-                <svg
-                  width="20"
-                  height="20"
-                  fill="none"
-                  stroke="var(--color-engineering-green)"
-                  strokeWidth="2"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
                 </svg>
               </span>
               <div>

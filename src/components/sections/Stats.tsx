@@ -5,7 +5,7 @@ import { StatCard } from "@/components/ui/Card";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 const STATS = [
-  { value: "50/50", label: "Engenharia & Software" },
+  { value: "50% / 50%", label: "Engenharia & Tecnologia" },
   { value: "15+", label: "Anos de Mercado" },
   { value: "200+", label: "Projetos Entregues" },
   { value: "CREA-MG", label: "Registro Profissional" },
