@@ -120,14 +120,6 @@ export function Hero() {
             >
               <div>
                 <div className="text-2xl font-extrabold text-[var(--color-technical-cyan)] font-mono tabular-nums">
-                  50% / 50%
-                </div>
-                <div className="text-xs text-white/50 uppercase tracking-wider mt-1">
-                  Engenharia & Tecnologia
-                </div>
-              </div>
-              <div>
-                <div className="text-2xl font-extrabold text-[var(--color-technical-cyan)] font-mono tabular-nums">
                   15+
                 </div>
                 <div className="text-xs text-white/50 uppercase tracking-wider mt-1">
@@ -140,6 +132,14 @@ export function Hero() {
                 </div>
                 <div className="text-xs text-white/50 uppercase tracking-wider mt-1">
                   Projetos Entregues
+                </div>
+              </div>
+              <div>
+                <div className="text-2xl font-extrabold text-[var(--color-technical-cyan)] font-mono tabular-nums">
+                  12
+                </div>
+                <div className="text-xs text-white/50 uppercase tracking-wider mt-1">
+                  Estados Atendidos
                 </div>
               </div>
             </motion.div>

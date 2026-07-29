@@ -8,38 +8,39 @@ const TECH_SERVICES = [
   {
     icon: (
       <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-        <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-      </svg>
-    ),
-    title: "Desenvolvimento de Software",
-    desc: "Sistemas sob encomenda, web e mobile para gestão empresarial",
-  },
-  {
-    icon: (
-      <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
         <path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
       </svg>
     ),
-    title: "Hardware & Periféricos",
-    desc: "Venda de computadores, notebooks e equipamentos de TI",
+    title: "Automação de Processos de Engenharia",
+    desc: "Geração automática de relatórios técnicos (RCA, RAS, monitoramento), preenchimento de formulários regulatórios, integração de dados de campo com templates de entregáveis. Redução de 70% no tempo de escrituração.",
   },
   {
     icon: (
       <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-        <path d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+        <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
       </svg>
     ),
-    title: "Suporte & Manutenção",
-    desc: "Reparação e manutenção de equipamentos e infraestrutura de TI",
+    title: "GIS, Sensoriamento Remoto e Drones",
+    desc: "Voos com RTK/PPK, ortomosaicos, nuvens de pontos, MDT/MDS, monitoramento de evolução de cava, pilhas e barragens; processamento fotogramétrico e LiDAR. Cobertura total em dias, precisão centimétrica.",
   },
   {
     icon: (
       <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-        <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+        <polyline points="9 22 9 12 15 12 15 22" />
       </svg>
     ),
-    title: "Consultoria em TI",
-    desc: "Planejamento, segurança e governança de tecnologia",
+    title: "Gestão de Dados Geoespaciais e Documentais",
+    desc: "Plataforma centralizada (desenvolvida internamente) para versionamento de projetos, controle de ARTs, gestão de condicionantes, repositório de laudos e relatórios com busca full-text. Auditoria instantânea, zero perda de documento, conformidade LGPD/ISO.",
+  },
+  {
+    icon: (
+      <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      </svg>
+    ),
+    title: "Monitoramento Remoto e Alertas",
+    desc: "Sensores IoT (piezômetros, inclinoímetros, radar, câmeras), aquisição contínua, processamento em nuvem, alertas automáticos por thresholds configuráveis. Dashboard em tempo real, relatórios periódicos, protocolo de emergência integrado. Detecção precoce, menos inspeções presenciais, conformidade PNSB.",
   },
 ];
 
@@ -126,8 +127,8 @@ export function Services() {
       <ScrollReveal>
         <SectionHeader
           label="Nossos Serviços"
-          title="Dois Pilares, Uma Empresa"
-          description="Engenharia e tecnologia sob um mesmo teto. Soluções integradas."
+          title="Engenharia com tecnologia embarcada."
+          description="Cada serviço combina conhecimento técnico especializado com ferramentas digitais próprias para entregar mais precisão, menos prazo e rastreabilidade total."
           align="center"
         />
       </ScrollReveal>
@@ -142,7 +143,7 @@ export function Services() {
                   width="20"
                   height="20"
                   fill="none"
-                  stroke="var(--color-technical-cyan)"
+                  stroke="var(--color-engineering-green)"
                   strokeWidth="2"
                   viewBox="0 0 24 24"
                 >
@@ -154,7 +155,7 @@ export function Services() {
                   Engenharia
                 </h3>
                 <p className="text-sm text-[var(--color-text-secondary)]">
-                  Minas, ambiental e projetos técnicos
+                  Minas, ambiental, barragens e projetos técnicos
                 </p>
               </div>
             </div>
@@ -183,18 +184,18 @@ export function Services() {
                 </svg>
               </span>
               <div>
-                <h3 className="text-lg font-extrabold text-[var(--color-engineering-green)]">
-                  Engenharia
+                <h3 className="text-lg font-extrabold text-[var(--color-technical-cyan)]">
+                  Tecnologia Aplicada
                 </h3>
                 <p className="text-sm text-[var(--color-text-secondary)]">
-                  Minas, ambiental e projetos técnicos
+                  Ferramentas digitais que aceleram a engenharia
                 </p>
               </div>
             </div>
           </div>
           <StaggerContainer className="flex flex-col gap-4" staggerDelay={0.08}>
-            {ENG_SERVICES.map((s) => (
-              <ServiceCard key={s.title} {...s} accent="green" />
+            {TECH_SERVICES.map((s) => (
+              <ServiceCard key={s.title} {...s} accent="cyan" />
             ))}
           </StaggerContainer>
         </ScrollReveal>

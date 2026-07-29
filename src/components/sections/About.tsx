@@ -53,8 +53,8 @@ export function About() {
           <ScrollReveal>
             <SectionHeader
               label="Sobre Nós"
-              title="Do código à obra — tudo em uma empresa só"
-              description="A AltaTerra nasceu com dois pilares de igual importância: engenharia e tecnologia. Desenvolvemos softwares sob encomenda, prestamos consultoria em TI e oferecemos serviços completos de engenharia de minas e ambiental."
+              title="Engenharia resolvida com rigor técnico e velocidade operacional."
+              description="A AltaTerra nasceu da união entre engenharia de campo e tecnologia de ponta. Não somos uma empresa de tecnologia que faz engenharia. Somos engenheiros que construíram tecnologia para entregar projetos melhores, mais rápido."
             />
           </ScrollReveal>
           <ScrollReveal delay={0.1}>
