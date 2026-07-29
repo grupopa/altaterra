@@ -5,7 +5,6 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 const PARTNERS = [
   { name: "CREA-MG", type: "Conformidade" },
-  { name: "ISO 9001", type: "Certificação" },
   { name: "ANM", type: "Regulador" },
   { name: "CETEM", type: "Parceria Técnica" },
   { name: "SENAI", type: "Capacitação" },

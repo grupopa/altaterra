@@ -23,9 +23,9 @@ const FOOTER_SECTIONS = [
     title: "Contato",
     links: [
       { label: "contato@altaterra.eng.br", href: "mailto:contato@altaterra.eng.br" },
-      { label: "+55 (31) 3091-5390", href: "tel:+553130915390" },
-      { label: "Belo Horizonte, MG", href: "#" },
-      { label: "WhatsApp", href: "https://wa.me/553130915390" },
+      { label: "+55 (38) 92000-7215", href: "tel:+5538920007215" },
+      { label: "João Pinheiro, MG", href: "#" },
+      { label: "WhatsApp", href: "https://wa.me/5538920007215" },
     ],
   },
   {

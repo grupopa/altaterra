@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const WHATSAPP_URL = "https://wa.me/553130915390";
+const WHATSAPP_URL = "https://wa.me/5538920007215";
 
 export function WhatsAppFab() {
   const [visible, setVisible] = useState(false);

@@ -74,8 +74,8 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">Telefone</h4>
-                  <a href="tel:+553130915390" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
-                    +55 (31) 3091-5390
+                  <a href="tel:+5538920007215" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
+                    +55 (38) 92000-7215
                   </a>
                 </div>
               </div>
@@ -87,8 +87,8 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">WhatsApp</h4>
-                  <a href="https://wa.me/553130915390" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
-                    (31) 3091-5390
+                  <a href="https://wa.me/5538920007215" target="_blank" rel="noopener noreferrer" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
+                    (38) 92000-7215
                   </a>
                 </div>
               </div>
