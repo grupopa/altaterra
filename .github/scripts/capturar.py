@@ -24,7 +24,7 @@ while queue and len(files)<100:
   if "text/html" in typ:
    parser=Parser(); parser.feed(data.decode("utf-8","replace"))
   elif "text/css" in typ:
-   refs=re.findall(r'url\\([\'"]?([^\'")]+)',data.decode("utf-8","replace"))
+   refs=re.findall(r"url[(]([^)]*)[)]",data.decode("utf-8","replace")); refs=[x.strip().strip(chr(34)).strip(chr(39)) for x in refs]
   for ref in refs:
    if not ref.startswith(("data:","#","javascript:")): queue.append(urllib.parse.urljoin(url,ref))
   print("FILE",path,len(data),flush=True)
