@@ -1,0 +1,11 @@
+name: Inspecionar site público
+on:
+  push:
+    branches: [ops/inspecao-site-publicado]
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capturar arquivos públicos do site atual
+        run: python3 .github/scripts/capturar.py
