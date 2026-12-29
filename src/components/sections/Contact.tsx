@@ -61,8 +61,8 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">Email</h4>
-                  <a href="mailto:contato@altaterra.eng.br" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
-                    contato@altaterra.eng.br
+                  <a href="mailto:contato@altaterraengenharia.com.br" className="text-[var(--color-text-secondary)] hover:text-[var(--color-technical-cyan)] transition-colors">
+                    contato@altaterraengenharia.com.br
                   </a>
                 </div>
               </div>

@@ -22,7 +22,7 @@ const FOOTER_SECTIONS = [
   {
     title: "Contato",
     links: [
-      { label: "contato@altaterra.eng.br", href: "mailto:contato@altaterra.eng.br" },
+      { label: "contato@altaterraengenharia.com.br", href: "mailto:contato@altaterraengenharia.com.br" },
       { label: "+55 (38) 92000-7215", href: "tel:+5538920007215" },
       { label: "João Pinheiro, MG", href: "#" },
       { label: "WhatsApp", href: "https://wa.me/5538920007215" },
